@@ -39,8 +39,22 @@ Other glasses and phones should work but have not been tried yet, so reports are
 1. Download `xr-cinema-online.apk` from the link above, on your phone.
 2. Open the file. Android asks you to allow your browser or file manager to install
    apps; allow it for this once.
-3. If Google Play Protect asks whether to scan or install the app, you can let it scan.
+3. If Google Play Protect says it has not seen this app before and recommends a scan,
+   choose "Scan app". The install carries on once the scan is done.
 4. Open XR Cinema Online and follow the three steps on its first screen.
+
+### On a Samsung phone
+
+Recent Samsung phones have Auto Blocker switched on. It refuses every app that does not
+come from the Play Store or the Galaxy Store, so the install is blocked until you switch
+it off:
+
+1. Open Settings > Security and privacy > Auto Blocker and switch it off. The phone asks
+   you to confirm that it is you.
+2. Install the app as described above.
+3. Switch Auto Blocker back on afterwards if you like. It only stops apps being installed,
+   so XR Cinema Online keeps working with it on. You will need to switch it off again to
+   install an update.
 
 Android does not update apps installed this way by itself. To get a new version,
 download and open the new file; your settings are kept. A tool such as Obtainium can
