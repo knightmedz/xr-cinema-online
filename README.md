@@ -21,7 +21,10 @@ Other glasses and phones should work but have not been tried yet, so reports are
 - **Captions you can read in 3D.** They are drawn once for each eye, and you choose
   their size, look, position and depth.
 - **The phone becomes a quiet remote.** While a video plays the phone screen goes dark
-  and locks. Double tap to play or pause, hold to unlock.
+  and locks. Double tap to play or pause, hold to unlock. Tap once and the glasses show
+  how far the video is, the time of day and the phone's battery.
+- **Turn off glasses screen.** One button pauses the video and blanks the glasses when
+  someone comes over. RayNeo glasses switch their display off altogether.
 - **YouTube for everyday watching.** Open on YouTube's home page, your subscriptions or
   a search for 3D videos. A video carries on to the next one in the list, with Next and
   Previous on the phone.
