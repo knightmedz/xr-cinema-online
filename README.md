@@ -22,6 +22,12 @@ Other glasses and phones should work but have not been tried yet, so reports are
   their size, look, position and depth.
 - **The phone becomes a quiet remote.** While a video plays the phone screen goes dark
   and locks. Double tap to play or pause, hold to unlock.
+- **YouTube for everyday watching.** Open on YouTube's home page, your subscriptions or
+  a search for 3D videos. A video carries on to the next one in the list, with Next and
+  Previous on the phone.
+- **RayNeo glasses switch themselves.** They are put into 3D for a 3D video and back
+  into 2D for a normal one. Other glasses are switched by hand, and the app tells you
+  when they are in the wrong mode.
 - **Works with your earbuds.** Play, pause and skip from a headset; the video pauses if
   your earbuds disconnect.
 - **Private.** No adverts, no analytics, no account, no sign-in. The app asks for no
